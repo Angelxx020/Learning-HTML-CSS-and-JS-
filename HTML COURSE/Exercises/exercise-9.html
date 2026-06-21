@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fieldset HTML</title>
+</head>
+<body>
+    <form>
+        <div>
+            <fieldset>
+                <legend>Like HTML</legend>
+                <input type="radio" name="yesorno" id="yes" value="yes"><label for="yes">Yes</label>
+                <input type="radio" name="yesorno" id="no" value="no"><label for="no">No</label>
+            </fieldset>
+        </div>
+        <div>
+            <label for="age">How old are you?</label>
+            <input type="number" name="age" id="age" min="18" max="70">
+        </div>
+        <div>
+            <label for="fruit">What's your favorite fruit?</label>
+            <input type="text" name="fruit" id="fruit" list="fruitList">
+            <datalist id="fruitList">
+                <option>Banana</option>
+                <option>Cherry</option>
+                <option>Apple</option>
+            </datalist>
+        </div>
+        <div>
+            <label for="email">What's your e-mail?</label>
+            <input type="email" name="email" id="email">
+        </div> 
+        <div>
+            <label for="shortMessage">Leave a short message: </label><br>
+            <textarea name="message" id="shortMessage" rows="5" cols="40" placeholder="Enter your message here..."></textarea>
+        </div>
+        <button type="submit">Submit</button>       
+    </form>
+</body>
+</html>

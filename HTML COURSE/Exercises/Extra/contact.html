@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>My Website</h1>
+            <ul>
+                <li><a href="../buildSite.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <section>
+        <form action="../buildSite.html" method="get">
+            <div style="display: flex; flex-direction: column; gap: 5px;">
+                <div>
+                    <label for="yourName">Your Name: </label>
+                    <input type="text" name="name" id="yourName" placeholder="First Name">
+                    <input type="text" name="name" id="lastName" placeholder="Last Name"><br>
+                </div>
+                <div>
+                    <label for="yourEmail">Your Email: </label>
+                    <input type="email" name="email" id="yourEmail" required placeholder="Email">
+                    <label for="yourPhone">Your Phone: </label>
+                    <input type="tel" name="phone" id="yourPhone" placeholder="Phone Number" required>
+                </div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 5px;">
+                <label for="yourMessage">Your Message: </label>
+                <textarea name="message" id="yourMessage" rows="5" cols="40" placeholder="Your message here..."></textarea>
+            </div><br>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+                <fieldset>
+                    <legend>Gender: </legend>
+                    <input type="radio" name="gender" id="male" value="male"><label>Male</label>
+                    <input type="radio" name="gender" id="female" value="female"><label>Female</label>
+                    <input type="radio" name="gender" id="other" value="other"><label>Other</label>
+                </fieldset>
+                <iframe id="termsAndConditions" src="./terms.html" width="600px" height="200px" title="Terms and Conditions"></iframe>
+                <label><input type="checkbox" value="true" required>Accept terms and conditions</label>
+            </div><br>
+            <button type="submit">Send Your Message: </button>
+        </form>
+    </section> <br>
+    <footer>
+        &copy; My Website
+    </footer>
+</body>
+</html>
